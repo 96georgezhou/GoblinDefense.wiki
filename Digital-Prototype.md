@@ -1,7 +1,7 @@
 Digital Prototype & presentation in May 16 2019
 
 # Link to Prototype
-[link] (https://96georgezhou.github.io/GoblinDefense/digital_prototype/)
+https://96georgezhou.github.io/GoblinDefense/digital_prototype/
 
 # Completed
 - Found a defense game asset from the unity asset store
@@ -15,7 +15,7 @@ Digital Prototype & presentation in May 16 2019
 - Manipulating UIs for the players. 
 - Creating multiple strategies for the game.
 - Timer feature
-- Creating a github Kanban area to manage the project [link](https://github.com/96georgezhou/GoblinDefense/projects)
+- Creating a GitHub Kanban area to manage the project [link](https://github.com/96georgezhou/GoblinDefense/projects)
 
 # Next Plan
 - Combining the tower
