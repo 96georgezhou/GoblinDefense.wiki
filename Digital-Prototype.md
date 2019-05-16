@@ -1,5 +1,8 @@
 Digital Prototype & presentation in May 16 2019
 
+# Link to Prototype
+[link] (https://96georgezhou.github.io/GoblinDefense/digital_prototype/)
+
 # Completed
 - Found a defense game asset from the unity asset store
 - Found goblin asset from the unity asset store
