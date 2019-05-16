@@ -6,8 +6,8 @@
 * [[Asset Refernces]]
 
 **Development Log**
-* [[May-9-2019]]
-* [[May-16-2019]]
-* [[May-23-2019]]
-* [[May-30-2019]]
+* [Paper Prototype]
+* [Digital Prototype]
+* [Alpha Testing]
+* [Beta Testing]
 * [[June-9-2019]]
