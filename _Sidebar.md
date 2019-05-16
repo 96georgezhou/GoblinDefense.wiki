@@ -8,6 +8,6 @@
 **Development Log**
 * [[Paper Prototype]]
 * [[Digital Prototype]]
-* [[Alpha Testing]]
-* [[Beta Testing]]
+* [[Alpha PlayTest]]
+* [[Beta PlayTest]]
 * [[June-9-2019]]
