@@ -3,7 +3,7 @@
 * [[Presentation]]
 
 **Documentation**
-* [[Asset Refernces]]
+* [[Asset References]]
 
 **Development Log**
 * [[Paper Prototype]]
