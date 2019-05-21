@@ -10,25 +10,25 @@ Digital Prototype & presentation in May 16 2019
 [General Transition](https://96georgezhou.github.io/GoblinDefense/Transition/)
 
 # Completed
-- Found a defense game asset from the unity asset store
-- Found goblin asset from the unity asset store
-- Made the grid on the ground
-- Made the color of the tower.
-- Made the five fantasy element on the tower selection area.
+- We found a designer who would draw images for the game. 
+- The base structure of the maps is completed. 
+- Tower attacking functionality is done. 
+- The basic design of the user interface is completed. 
+- Enemy navigation method is implemented. 
 
 # Current working
 - Working on the combination of the towers.
 - Manipulating UIs for the players. 
 - Creating multiple strategies for the game.
 - Timer feature
-- Creating a GitHub Kanban area to manage the project [link](https://github.com/96georgezhou/GoblinDefense/projects)
 
 # Next Plan
 - Combining the tower
 - Finishing Level 1 for the Alpha playtesting
 
 # Obstacle
-- Designing of the game and the code structure.
+- Combining the user interface and the actual game map. 
+- Balancing variables among enemy and towers. 
 
 # Reflection
 - Good overall
