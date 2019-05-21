@@ -1,7 +1,11 @@
 Digital Prototype & presentation in May 16 2019
 
-# Link to Prototype
-https://96georgezhou.github.io/GoblinDefense/digital_prototype/
+# Link to Prototypes
+[EnemyAnimation](https://96georgezhou.github.io/GoblinDefense/EnemyAnimation/)
+
+[EnemyPool](https://96georgezhou.github.io/GoblinDefense/EnemyPool/)
+
+[TowerAttacking](https://96georgezhou.github.io/GoblinDefense/TowerAttacking/)
 
 # Completed
 - Found a defense game asset from the unity asset store
