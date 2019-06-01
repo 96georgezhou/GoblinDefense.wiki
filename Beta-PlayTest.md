@@ -12,6 +12,7 @@ Kris
 * Tank Prefab with left and right animation
 * Grid size fixed (no way out of bounds)
 * fixed BG size so that it looks fit
+
 Haram
 * Working on building WebGL so that it can be published online 
 * Canvas empty space 
