@@ -5,7 +5,7 @@ Beta Playtest in May 30 2019
 - Basic UI is structured 
 
 # Current working
-- Kris
+Kris
 * Working on allocating different animators for different towers 
 * Soldier dying animator
 * Soldier Shooting animator
