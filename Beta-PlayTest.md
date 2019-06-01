@@ -12,8 +12,18 @@ Kris
 * Tank Prefab with left and right animation
 * Grid size fixed (no way out of bounds)
 * fixed BG size so that it looks fit
-- Haram is working on building WebGL so that it can be published online 
-- George is working on the Health System, point system, and enemy AI
+Haram
+* Working on building WebGL so that it can be published online 
+* Canvas empty space 
+* Pop up window for tutorial 
+* Status bar on the Canvas 
+* Background Music 
+* "QWERT" for placing tower 
+
+George
+* Working on the Health System
+* Working on the Point system
+* Working on the Enemy AI
 
 # Next Plan
 - Finish implementing and balancing 
