@@ -1,1 +1,1 @@
-(https://github.com/96georgezhou/GoblinDefense/wiki/Image/mainPage.png)
+[[https://github.com/96georgezhou/GoblinDefense/wiki/Image/mainPage.png]]
