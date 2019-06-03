@@ -10,4 +10,8 @@
 [Current progress](https://github.com/96georgezhou/GoblinDefense/projects)
 
 # Video Test
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/lGLPgouQ23Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+<div align="center">
+    <iframe width="1280" height="720" src="https://www.youtube.com/embed/lGLPgouQ23Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
