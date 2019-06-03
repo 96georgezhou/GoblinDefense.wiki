@@ -1,4 +1,4 @@
-**Project**
+**Goblin Defense**
 * [[Home]]
 * [[Presentation]]
 * [[Game Trailer]]
