@@ -1,6 +1,5 @@
 **Goblin Defense**
 * [[Home]]
-* [[Presentation]]
 * [[Game Trailer]]
 
 **Reference**
