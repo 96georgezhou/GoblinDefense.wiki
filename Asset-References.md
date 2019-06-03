@@ -11,3 +11,8 @@
 - Unity Playground 
     - Background space image
     - Boundary Asteroids
+- A* algorithm scripts ([link](https://arongranberg.com/astar/docs/pathfinding-2d.php))
+    - AILerp.cs 
+    - Seeker.cs
+    - AIDestinationSetter.cs
+    - AstarPath.cs
