@@ -2,9 +2,9 @@
 - Five Fantasy Element button ([link](https://n-u-rp.fandom.com/wiki/The_Five_Elements))
 - Five Fantasy Element bullet 
     - Water Bullet ([link](https://picsart.com/i/sticker-effect-light-ball-circle-blue-magic-effects-glow-235449840105212))
-    - Fire Bullet ([link] ())
-    - Earth Bullet ([link] ()) 
-    - Lightning Bullet ([link] ())
+    - Fire Bullet ([link](https://www.deviantart.com/wyonet/art/Fireball-362279779))
+    - Earth Bullet ([link](https://es.videoblocks.com/video/abstract-energy-ball-science-background-green-loop-swqks0c4zjclaq82p)) 
+    - Lightning Bullet ([link](https://ya-webdesign.com/image/lightning-ball-png/413027.html))
    
 - Fatansy Wooden Gui ([link](https://assetstore.unity.com/packages/2d/gui/fantasy-wooden-gui-free-103811))
 - Text Mesh Pro ([link](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126))
