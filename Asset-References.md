@@ -1,7 +1,7 @@
 # Image refernces
 - Five Fantasy Element button ([link](https://n-u-rp.fandom.com/wiki/The_Five_Elements))
 - Five Fantasy Element bullet 
-    - Water Bullet ([link] (https://picsart.com/i/sticker-effect-light-ball-circle-blue-magic-effects-glow-235449840105212))
+    - Water Bullet ([link](https://picsart.com/i/sticker-effect-light-ball-circle-blue-magic-effects-glow-235449840105212))
     - Fire Bullet ([link] ())
     - Earth Bullet ([link] ()) 
     - Lightning Bullet ([link] ())
