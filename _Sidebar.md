@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Game Trailer]]
 * [[Postmortem Presentation]]
-* [[Downloadable Game]]
+* [[Download Game]]
 
 **Reference**
 * [[Asset References]]
