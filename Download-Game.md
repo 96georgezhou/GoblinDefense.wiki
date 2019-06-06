@@ -1,2 +1,1 @@
-- [[Windows(x64) download](https://students.washington.edu/kharam/private/GoblinDefense.zip)]
-- [[macOS download](https://students.washington.edu/kharam/private/GoblinDefenseMAC.zip)]
+- [[Link to download page](https://ccomai92.github.io/)]
