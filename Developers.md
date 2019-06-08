@@ -1,5 +1,5 @@
 # A-Team 
-## Gihwan Kwon 
+## Gihwan "Kris" Kwon 
 
 ## George Zhou 
 
