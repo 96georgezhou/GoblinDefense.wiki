@@ -1,7 +1,6 @@
 **Goblin Defense**
 * [[Home]]
 * [[Game Trailer]]
-* [[Postmortem Presentation]]
 * [[Download Game]]
 * [[Developers]]
 
@@ -13,4 +12,5 @@
 * [[Digital Prototype]]
 * [[Alpha PlayTest]]
 * [[Beta PlayTest]]
-* [[June-9-2019]]
+* [[Postmortem Presentation]]
+* [[Game Presentation]]
