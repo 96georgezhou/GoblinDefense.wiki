@@ -4,6 +4,7 @@
   * Project Management
   * Enemy AI
   * Enemy Animation 
+  * Trailer
 * Contact
   * kwonerstone3@gmail.com
 
@@ -17,5 +18,6 @@
 ## Haram Kwon
 * Role: Game Developer & Designer
   * Game UI 
+  * Sound Tracks
 * Contact
   * kharam1436@gmail.com
