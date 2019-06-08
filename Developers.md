@@ -10,6 +10,7 @@
 
 ## George Zhou 
 * Role: Game Developer & Designer
+  * Project Management
   * Tower AI 
   * Tower Animation
 * Contact
@@ -17,6 +18,7 @@
 
 ## Haram Kwon
 * Role: Game Developer & Designer
+  * Project Management
   * Game UI 
   * Sound Tracks
 * Contact
