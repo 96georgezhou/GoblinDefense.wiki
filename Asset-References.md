@@ -35,7 +35,7 @@
     - AIDestinationSetter.cs
     - AstarPath.cs
 
-- StarCraft (Original Game Soundtrack)
+- Original Game Soundtrack ([link](https://www.blizzard.com/en-us/games/music/sc.html))
     - Terran One
     - StarCraft Main Title
     - Char Falls Under Directorate Control
