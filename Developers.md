@@ -12,7 +12,7 @@
   * Tower AI 
   * Tower Animation
 * Contact
-  * 
+  * xz58@uw.edu
 
 ## Haram Kwon
 * Role: Game Developer & Designer
