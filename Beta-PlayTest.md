@@ -4,6 +4,12 @@ Beta Playtest in May 30 2019
 - Integrated all basic game mechanics and simple goal of the game
 - Basic UI is structured 
 
+# Decisions after the play-test review
+- Make tutorials for the beginners
+- Implement different powers for the towers 
+- Implement diverse enemies 
+- Power balance among divers towers and the diverse enemies
+
 # Current working
 Kris
 * Working on allocating different animators for different towers 
@@ -11,10 +17,8 @@ Kris
 * Soldier Shooting animator
 * Tank Prefab with left and right animation
 * Grid size fixed (no way out of bounds)
-* fixed BG size so that it looks fit
 
 Haram
-* Working on building WebGL so that it can be published online 
 * Canvas empty space 
 * Pop up window for tutorial 
 * Status bar on the Canvas 
@@ -29,6 +33,7 @@ George
 # Next Plan
 - Finish implementing and balancing 
 - Embellish for better player experience
+- Finish tutorial 
 - Making a trailer for the final version. 
 
 # Obstacle
