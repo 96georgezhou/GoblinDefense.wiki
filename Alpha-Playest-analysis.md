@@ -1,7 +1,9 @@
 # Review 
-* "Nice towers"
-* "More unique levels"
-* "show UI"
+* Positive 
+  * "Nice towers"
+  * "More unique levels"
+* Negative
+  * "show UI"
 
 # Decision 
 * Should not spend time on visuals 
