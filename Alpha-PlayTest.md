@@ -3,9 +3,16 @@ Alpha Playtest in May 23 2019
 # Completed
 - Results of digital prototypes are integrated for testing
 
+# Decision after the playtest
+- Should not spend time on visuals 
+- Should focus more on game mechanics 
+- Abandon 3D platform 
+- Need better pathFinding algorithm for the AIs
+- Build from scratch in 2D platform 
+
 # Current working
 - Haram is working on User Interface which user can drag and drop the towers
-- George is working on tower AI to be smoother
+- George is working on tower AI mechanics
 - Kris is working on utilizing 2D specific search algorithm rather than the built-in navMesh algorithm
 
 # Next Plan
