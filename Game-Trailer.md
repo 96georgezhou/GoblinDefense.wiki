@@ -1,1 +1,1 @@
-[![Go to Trailer](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=X57WTxoVniY&feature=youtu.be)
+[Go to Trailer](https://www.youtube.com/watch?v=X57WTxoVniY&feature=youtu.be)
