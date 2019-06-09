@@ -11,6 +11,7 @@
 
 ## 3 highest priority items for next 2-weeks
   * Focus on detailed game animation 
-  * Various level or play mode
+  * Smoother UI experiences
   * Tower combination mechanics 
+  
 
