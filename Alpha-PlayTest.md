@@ -3,7 +3,7 @@ Alpha Playtest in May 23 2019
 # Completed
 - Results of digital prototypes are integrated for testing
 
-# Decisions after the playtest review
+# Decisions after the play-test review
 - Should not spend time on visuals 
 - Should focus more on game mechanics 
 - Abandon 3D platform 
