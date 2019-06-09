@@ -24,5 +24,5 @@
 # Decision
   * Making tutorial for the beginners
   * Implement different powers for the towers
-  * Implement divers enemies
-  * Balance among towers' power and the enemies. 
+  * Implement diverse enemies
+  * Power balance among towers and the enemies. 
