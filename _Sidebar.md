@@ -8,7 +8,7 @@
 **Reference**
 * [[Asset References]]
 
-**Playtesting Report**
+**Playtesting Reports**
 * [[Alpha Playest analysis]]
 * [[Beta Playest analysis]]
 * [[Final Playest analysis]]
