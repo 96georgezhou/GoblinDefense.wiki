@@ -7,7 +7,8 @@ Paper Prototype Presentation ([link](https://uwnetid-my.sharepoint.com/:p:/g/per
 - Discussion of theme, mechanics, and plan.
 
 # Current working
-- Start building the game, and find a good asset from the webpage.
+- Start building the game
+- Found good assets from the webpage.
 
 # Next Plan
 - Working on a digital prototype.
