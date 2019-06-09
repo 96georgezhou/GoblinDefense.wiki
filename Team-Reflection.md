@@ -7,6 +7,7 @@
 ## Evidence 
   * The final playable game submitted on time
   * The play testers got addicted to the game 
+    * "Fun to play even if it has limited functionality"
 
 ## 3 highest priority items for next 2-weeks
   * Focus on detailed game animation 
