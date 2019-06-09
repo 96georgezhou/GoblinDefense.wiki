@@ -1,13 +1,11 @@
 # Review 
 * Positive 
-  * The game has solid mechanics with an obvious goal.
-  * Hard game, which for me is enjoyable.
-  * Game is fun
-  * I really enjoy the theme of the game. Reminds me of Bust-A-Move and Galaga
-  * Dragging tower
-  * Nice drag and drop. 
-  * Good graphics
-  * Fun to play even if it has limited functionality.
+  * "The game has solid mechanics with an obvious goal"
+  * "Hard game, which for me is enjoyable"
+  * "I really enjoy the theme of the game. Reminds me of Bust-A-Move and Galaga"
+  * "Nice drag and drop"
+  * "Good graphics"
+  * "Fun to play even if it has limited functionality"
   * Interface looks good, visually its coming together.
   * Fine mechanics. 
   * Solid gameplay
